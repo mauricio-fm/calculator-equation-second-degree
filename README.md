@@ -1,1 +1,1 @@
-# mauricio-fm-calculator-equation-second-degree
+# calculator-equation-second-degree
