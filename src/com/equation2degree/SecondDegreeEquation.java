@@ -20,6 +20,9 @@ public class SecondDegreeEquation {
         System.out.println("The delta value is -> " + deltaValue);
 
         double[] roots = calculateRoots(a, b, deltaValue);
+
+        // If there is no symbol before the coefficients, the number is positive; if there is a "-", it is negative.
+        System.out.println("The complete equation is -> " + a + "x² " + b + "x " + c + " = 0");
         
         if (roots.length == 2) {
             System.out.println("x1 = " + roots[0]);
